@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keptvow": {
+      "type": "http",
+      "url": "https://keptvow.com/mcp"
+    }
+  }
+}
