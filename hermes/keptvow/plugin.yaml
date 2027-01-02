@@ -1,0 +1,18 @@
+name: keptvow
+version: 0.1.0
+description: Check a paid link or wallet with Keptvow before the agent pays it, with a dollar limit even for sellers nobody has tried.
+author: Keptvow
+homepage: https://keptvow.com
+license: MIT
+requires_hermes: ">=1.1.0"
+config_schema:
+  tools:
+    type: list
+    description: Names of the paying tools to check first. Leave it out for the built-in list; an empty list checks none.
+  app:
+    type: str
+    description: Your app's name and website, sent to Keptvow for more free checks a day. Optional.
+provides_tools:
+  - keptvow_check
+provides_hooks:
+  - pre_tool_call
